@@ -43,7 +43,7 @@ Removed:
 
 ## 1.09 - 28 December 2026
 
-- Fixed: floppy errors on an STE with the later DMA chip (C025913-38).
+- Fixed: floppy errors on an STE with the normal C025913-38 DMA chip.
 
 ## 1.08 - 26 December 2026
 
