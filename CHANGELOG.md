@@ -1,0 +1,114 @@
+# Change log
+
+Everything that changed in the ST536 TOS since the first version, newest build first. The build number is on the screen under the Atari logo (1.04 and later).
+
+Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
+
+## 1.10 - 29 December 2026
+
+Measured on my STE536 with GEMBench 7 (640 x 200, blitter and caches on, no NVDI or other VDI), against the TOS I had in it before:
+
+| Test | Before, seconds | 1.10, seconds | Speed |
+|---|---|---|---|
+| GEM Dialog Box | 6.060 | 3.200 | 189% |
+| VDI Text | 5.725 | 0.435 | 1316% |
+| VDI Text Effects | 7.775 | 5.765 | 135% |
+| VDI Small Text | 8.340 | 5.135 | 162% |
+| VDI Graphics | 9.565 | 8.395 | 114% |
+| GEM Window | 5.095 | 3.075 | 166% |
+| Blitting | 2.345 | 2.170 | 108% |
+| VDI Scroll | 5.295 | 4.365 | 121% |
+| Justified Text | 4.720 | 3.415 | 138% |
+| VDI Enquire | 6.555 | 4.215 | 156% |
+
+That makes 176% for the display tests together. The CPU and memory tests stay at 100%, TOS has nothing to do with those. The memory tests at the start are also quicker, and the desktop comes up a lot sooner.
+
+New:
+
+- **Program Flags** in the Options menu (or press P). Select a program, and set fast load, load into TT-RAM and memory from TT-RAM with three buttons. It works for several files one after the other. The file keeps its date.
+- **All nine languages.** UK, US, German, French, Spanish, Italian, Swedish, Swiss German and Swiss French.
+- **EmuTOS 1.4 is in the second half of the ROM**, in the same language.
+
+Fixed:
+
+- Options menu outside the UK ROM: the Blitter item had no text, and the text of the Cache item was written over another part of memory. Both items are now right in every language.
+- Opening a floppy window always reads the disk again, and the other open windows of that drive are updated as well. Before, a floppy that had been changed on a PC could still show its old contents until you pressed Escape. Atari's TOS does that as well.
+- Escape on a floppy window now updates the other windows of that drive too.
+- Start-up messages: letters with accents were shown as question marks in German, French, Spanish and Swedish. Long lines were cut off in low resolution.
+
+Removed:
+
+- **The screen printout** ("Print Screen" and Alt-Help) for the Atari and Epson printers of the 80s, to make room for the new things. EmuTOS does not have it either. Its own list of functions says this about it: "useless - will not be implemented" (Prtblk, in doc/status.txt). Alt-Help itself still works for programs that use it to save a screenshot.
+- A spare line in the UK Options menu which did nothing.
+
+## 1.09 - 28 December 2026
+
+- Fixed: floppy errors on an STE with the later DMA chip (C025913-38).
+
+## 1.08 - 26 December 2026
+
+Faster with TT-RAM fitted (GemBench 6, blitter off, seconds):
+
+| Test | 1.07 | 1.08 |
+|---|---|---|
+| GEM Dialog Box | 5.620 | 3.400 |
+| VDI Text Effects | 13.370 | 6.615 |
+| VDI Enquire | 6.845 | 4.455 |
+| GEM Window | 5.100 | 4.065 |
+
+- Programs no longer run slower depending on what was loaded before them.
+- Fixed: the bell. A click beside a dialog box, or a program that rings the bell, made no sound and disturbed the floppy drive instead. All ST536 TOS builds before this one have that fault, Atari's own TOS 2.06 does not.
+- Fixed: a program that asked for an impossible amount of memory could damage TOS's memory lists.
+
+## 1.07 - 25 December 2026
+
+- Copying lots of small files on the desktop is up to twice as fast (400 small files between two hard disk partitions: 16.3 to 7.6 seconds).
+- The desktop says so and stops if files could not be written, instead of going on with the next one.
+
+## 1.06 - 25 December 2026
+
+- Fixed: the desktop sometimes came up in low resolution and not in the one that was saved. That is an old fault, Atari's own TOS 1.62 to 3.06 have it as well.
+- The mouse pointer starts 3 pixels higher, so the Alternate and arrow keys land on the file names in the file selector.
+
+## 1.05 - 25 December 2026
+
+- Copying, moving and deleting on the desktop is about twice as fast, on floppies up to three times. It looks the same as before.
+
+| 60 files, 365K | 1.04 | 1.05 |
+|---|---|---|
+| copy to another drive | 4.1 s | 1.9 s |
+| move to another drive | 6.0 s | 2.9 s |
+| delete | 1.5 s | 0.8 s |
+| hard disk to floppy | 203 s | 65 s |
+| floppy to hard disk | 52 s | 29 s |
+
+- Safer: if the power goes or somebody presses reset during a copy, the files on the disk are not damaged any more.
+- Fixed: a rare crash while the AUTO folder programs start.
+- Fixed: renaming a file into a folder on a full disk could lose the file and crash the machine.
+- Fixed: Undo stops a copy at the first press.
+
+## 1.04 - 24 December 2026
+
+- The build number is shown under the logo.
+- The memory test is faster (measured on my STE536: 64MB of TT-RAM 14.5 to 11.6 seconds, 4MB of ST-RAM 7.3 to 6.9). It checks as much as before.
+
+## 1.03 - 24 December 2026
+
+- Plain text is drawn about six times as fast (GemBench 6 VDI Text: 3.725 to 0.510 seconds).
+
+## 1.02 - 24 December 2026
+
+- Small and justified text is drawn faster (GemBench 6 VDI Small Text, blitter off: 13.210 to 4.915 seconds).
+
+## 1.01 - 24 December 2026
+
+- The check of the ROM is done before anything is copied from it. A bad ROM stops there.
+
+## 1.00 - 24 December 2026
+
+- Much quicker start: from reset to the desktop with a floppy in, 4MB of ST-RAM and 64MB of TT-RAM, 75 seconds before and about 30 now.
+- No long wait when no IDE drive is connected or no floppy is in.
+
+## The first version - December 2026
+
+Atari's TOS 2.06, patched for the ST536: 68030 support, ROM check and copy to TT-RAM at the start, test of the ST-RAM and the TT-RAM, cacheable ROM area, and Blitter and Cache items in the Options menu. This is the TOS.bin of 14 December 2026.

@@ -1,0 +1,3 @@
+*.bin binary
+*.TXT -text
+*.gz binary
