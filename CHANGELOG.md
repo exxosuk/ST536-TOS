@@ -4,6 +4,12 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.11 - 29 December 2026
+
+- Fixed: rubbish on the screen for a moment after switching on, before the green screen. The screen now stays white until then. On a monochrome monitor there can still be a very short flash.
+
+Everything else is the same as 1.10.
+
 ## 1.10 - 29 December 2026
 
 Measured on my STE536 with GEMBench 7 (640 x 200, blitter and caches on, no NVDI or other VDI), against the TOS I had in it before:
