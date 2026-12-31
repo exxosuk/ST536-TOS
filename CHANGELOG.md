@@ -4,6 +4,15 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.15 - 31 December 2026
+
+No new features, and everything works the same as in 1.14.
+
+- Old code, duplicate icons and duplicate texts that TOS 2.06 no longer needs are gone. That leaves about 1250 bytes more room in the ROM in every language, for later additions. No feature was removed.
+- The desktop takes about 800 bytes less memory.
+
+1.14 is still here for now, in the same folders.
+
 ## 1.14 - 31 December 2026
 
 Build 1.13 was not published, its changes are in here.
