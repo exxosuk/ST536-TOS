@@ -20,7 +20,7 @@ Current build: **1.17**, 31 December 2026. What changed in every build is in [CH
 | ST536_TOS_1.17_SG.bin | TOS 2.06, Swiss German | EmuTOS 1.4, Swiss German |
 | ST536_TOS_1.17_SF.bin | TOS 2.06, Swiss French | EmuTOS 1.4, French (there is no Swiss French EmuTOS, so its keyboard is the French one) |
 
-**Older builds: 1.16 and 1.15.** They are still here for now, in the same folders, with their number in the file names. Both have a fault: dropping a file on a program does not start it. Please use 1.17.
+**Previous build: 1.16.** It is still here for now, in the same folders, with 1.16 in the file names. It has a fault: dropping a file on a program does not start it. Please use 1.17.
 
 ## Fitting it
 

@@ -15,7 +15,7 @@ New:
 - **Desktop Configuration** shows the free ST-RAM and the free TT-RAM separately, in KB or MB, for example "Free: ST-RAM 3914 KB, TT-RAM 53.7 MB". Before it was one long number in bytes for both.
 - **Desktop Info** shows the build number and its date.
 
-Both are in all nine languages. 1.16 and 1.15 are still here for now, in the same folders.
+Both are in all nine languages. 1.16 is still here for now, in the same folders.
 
 ## 1.16 - 31 December 2026
 
