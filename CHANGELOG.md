@@ -4,6 +4,29 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.14 - 31 December 2026
+
+Build 1.13 was not published, its changes are in here.
+
+Changed:
+
+- "Sort AUTO Folder" in the Options menu is now called **Boot Config**.
+- A double click turns a program on or off. One click does nothing any more, that happened too easily when you only wanted to drag a name.
+- Two buttons, Enable all and Disable all, in place of "All on/off".
+- Turning programs on or off without changing the order is quicker, as nothing has to be moved for that.
+
+New:
+
+- Boot Config warns you when EVDI and MiNT are both on and EVDI comes after MiNT. EVDI has to load first.
+
+Fixed:
+
+- **A file can no longer end up empty when the power goes while it is being moved.** That could happen to one program in 1.12 if you switched off while Sort AUTO Folder was saving, and to any other program that moves files from one folder to another. TOS 1.62 does it as well. If the machine is switched off while Boot Config is saving, open Boot Config again and press Save, and everything is put back.
+  After a power cut in the middle of a move, a file can show up in both folders. Do not delete one of the two: move it again, and TOS puts it right.
+- When you dragged a name very quickly, the one next to it could move instead.
+
+Some code that nothing used is gone, so there is a bit more room in the ROM. No feature was removed.
+
 ## 1.12 - 31 December 2026
 
 New:
