@@ -1,6 +1,6 @@
 # ST536 TOS
 
-ROM images for my ST536 and STE536 68030 accelerators: TOS 2.06 patched for these boards, and EmuTOS, both in one ROM. ROM images only, no source code.
+ROM images for my ST536 and STE536 68030 accelerators: TOS 2.06 patched for these boards, and EmuTOS, both in one ROM. ROM images, and a small program to try them out without programming a ROM. No source code.
 
 By exxos - [exxosforum.co.uk](https://www.exxosforum.co.uk)
 
@@ -31,6 +31,15 @@ Current build: **1.17**, 31 December 2026. What changed in every build is in [CH
 - **For the ST536 and STE536 only.** The TOS half does not run on a 68000. For that there is a separate ROM, see below.
 - With the current firmware there is nothing to put in the AUTO folder. Older programs such as MAPROM, FASTROM, CACHEROM and BLTFIX are not needed.
 - Keep your old EPROM, so you can always go back.
+
+## Try it first, without programming a ROM
+
+LOADTOS in the [loadtos](loadtos) folder starts a TOS from a file, on an ST536 or STE536. The ROM chips are not touched, and a reset, or switching off, brings your own TOS back.
+
+- Take the TOS for your country from the roms folder, rename it to TOS.IMG and put it in one folder with LOADTOS.TTP.
+- Start LOADTOS.TTP with an empty line, press 1 for the TOS half and then Y.
+- It does not start EmuTOS, and the blitter stays off while a loaded TOS runs.
+- It has run on my own STE536 and in an emulator, not on other boards yet. More is in [README.TXT](loadtos/README.TXT).
 
 ## Experimental: a ROM for the 68000
 

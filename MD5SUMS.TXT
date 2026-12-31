@@ -106,3 +106,4 @@ f12f8e8b2e09fa244ff68f89c5b5deb4  roms_68000_experimental/two_chips/ST536_TOS_1.
 a66468ec27dd8a443ebfd8353e3b4f0a  roms_68000_experimental/two_chips/ST536_TOS_1.17_68000_UK_LO.bin
 16e47eb37ecdbb0ee3d23a0bac9a5a3d  roms_68000_experimental/two_chips/ST536_TOS_1.17_68000_US_HI.bin
 ba00960cfd9c12fc89895e5d04088961  roms_68000_experimental/two_chips/ST536_TOS_1.17_68000_US_LO.bin
+7ba8d53d6cb360aa4dba3513f3428cb7  loadtos/LOADTOS.TTP

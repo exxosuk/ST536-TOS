@@ -4,6 +4,10 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## LOADTOS 1.2 - 31 December 2026
+
+New here: a program that starts one of these TOS images from a file, so you can try a build before you program a ROM. It is in the loadtos folder.
+
 ## 1.17 - 31 December 2026
 
 Fixed:
