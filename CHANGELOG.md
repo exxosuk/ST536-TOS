@@ -4,6 +4,19 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.17 - 31 December 2026
+
+Fixed:
+
+- **Dropping a file on a program starts the program again.** The icon of the program was not selected when you dragged a file over it, and letting go copied the file. That was a fault in my own builds, from 1.05 to 1.16. Atari's TOS 2.06 does it right.
+
+New:
+
+- **Desktop Configuration** shows the free ST-RAM and the free TT-RAM separately, in KB or MB, for example "Free: ST-RAM 3914 KB, TT-RAM 53.7 MB". Before it was one long number in bytes for both.
+- **Desktop Info** shows the build number and its date.
+
+Both are in all nine languages. 1.16 and 1.15 are still here for now, in the same folders.
+
 ## 1.16 - 31 December 2026
 
 Fixed:
@@ -12,7 +25,7 @@ Fixed:
   - Holding Alternate while you drag with a real mouse still means copy and rename, and Control still means move.
   - If you do want to rename a file while using the keyboard mouse: keep Insert held down, let go of Alternate and press it again, then let go of Insert.
 
-Everything else is the same as in 1.15, which is still here for now, in the same folders.
+Everything else is the same as in 1.15.
 
 ## 1.15 - 31 December 2026
 
