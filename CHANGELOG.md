@@ -4,6 +4,24 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.12 - 31 December 2026
+
+New:
+
+- **Sort AUTO Folder** in the Options menu. It shows the programs in the AUTO folder in the order they are started.
+  - Drag a name to where it should be.
+  - Click a name to turn it off or on. PRG becomes PRX and TOS becomes TOX, or back. "All on/off" does it for all of them.
+  - Reload shows what is on the disk again, Save writes the changes, Cancel leaves everything as it was.
+  - It works on any drive from A to P, in low, medium and high resolution. If there is already a file with the new name, it tells you and leaves both alone.
+  - It is laid out like the old AUTOSORT program, so it should look familiar. The code is new.
+- **An experimental ROM for the 68000**, in its own folder. Only tested in an emulator so far, see the [read-me](README.md).
+
+Fixed:
+
+- **French, Swiss French and Italian, builds 1.10 and 1.11:** opening the Options menu in low resolution wrote over a small part of the desktop's memory. If you use one of these languages, please update. The other languages, and medium and high resolution, were not affected.
+
+There is about 2K less free memory than in 1.11, because of that fix.
+
 ## 1.11 - 29 December 2026
 
 - Fixed: rubbish on the screen for a moment after switching on, before the green screen. The screen now stays white until then. On a monochrome monitor there can still be a very short flash.
