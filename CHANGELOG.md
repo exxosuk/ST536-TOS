@@ -4,14 +4,22 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.16 - 31 December 2026
+
+Fixed:
+
+- **Copying files with the keyboard mouse no longer asks for a new name.** Moving the mouse with Alternate and the arrow keys means that Alternate is held down, and holding Alternate while you drag a file also means copy and rename. So a file dragged that way always came up as "Copy and rename". It is just copied now. Atari's own TOS 2.06 has this problem as well.
+  - Holding Alternate while you drag with a real mouse still means copy and rename, and Control still means move.
+  - If you do want to rename a file while using the keyboard mouse: keep Insert held down, let go of Alternate and press it again, then let go of Insert.
+
+Everything else is the same as in 1.15, which is still here for now, in the same folders.
+
 ## 1.15 - 31 December 2026
 
 No new features, and everything works the same as in 1.14.
 
 - Old code, duplicate icons and duplicate texts that TOS 2.06 no longer needs are gone. That leaves about 1250 bytes more room in the ROM in every language, for later additions. No feature was removed.
 - The desktop takes about 800 bytes less memory.
-
-1.14 is still here for now, in the same folders.
 
 ## 1.14 - 31 December 2026
 
