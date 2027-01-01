@@ -4,6 +4,29 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.21 - 1 January 2027
+
+Build 1.20 was not published, its changes are in here. This one is about floppies. It has only been tested in an emulator so far, with the times of a real drive.
+
+Faster, and every sector is still checked:
+
+| Double sided disk, seconds | 1.19 | 1.21 |
+|---|---|---|
+| ST536 and STE536, GEM Format | 95 | 67 |
+| ST536 and STE536, copying a whole floppy to another in GEM | 111 | 98 |
+| 8MHz STE with the 68000 ROM, GEM Format | 98 | 68 |
+| 8MHz STE with the 68000 ROM, copying a whole floppy to another in GEM | 117 | 98 |
+
+- Copying a single sided disk is quicker as well.
+- High density disks take as long to copy as before.
+
+Fixed:
+
+- When Format found a bad sector, it marked the wrong part of the disk as bad. So the bad part was still used for files. Atari's TOS 2.06 does it as well. Now it marks the part where the bad sector really is.
+- After the drive moves its head, Format and the whole disk copy always give it time to settle before anything is written. Before this, it depended on how long the computer took.
+
+1.19 and 1.17 are still here for now, in the same folders.
+
 ## 1.19 - 1 January 2027
 
 Build 1.18 was not published, its changes are in here.
@@ -28,8 +51,6 @@ Changed:
 Fixed, in the experimental ROM for the 68000 only:
 
 - Small text was drawn slower than by Atari's TOS on a machine with a blitter. GEMBench Small Text on an 8MHz STE took 34.0 seconds, now it is 23.1 (Atari's TOS 2.06: 22.6).
-
-1.17 is still here for now, in the same folders. 1.16 is not here any more.
 
 ## LOADTOS 1.2 - 31 December 2026
 
