@@ -25,7 +25,8 @@ Current build: **1.19**, 1 January 2027. What changed in every build is in [CHAN
 ## Fitting it
 
 - Each file is 512K, for one 27C4096 EPROM.
-- Some programmers need the bytes swapped. For those there are the same ROMs in the roms_byteswapped folder. The normal files start with the bytes 60 2E, the swapped ones with 2E 60. If the ROM does not start at all, try the other one.
+- **Check the byte order before you burn it.** There are two kinds of file, and which one is right depends on your EPROM programmer. The files in the roms folder start with the bytes 60 2E. The ones in roms_byteswapped have the same contents with every pair of bytes swapped, so they start with 2E 60. My programmer needs the swapped ones.
+- To find out: read the TOS ROM which is in the board now with your programmer and look at the first two bytes it shows. If they are 2E 60, take a file from roms_byteswapped. If they are 60 2E, take one from roms. With the wrong kind the computer does not start, and a one-time EPROM can't be used again.
 - The checksums are in MD5SUMS.TXT.
 - The ROM header on the board picks which half starts: BANK 0 is TOS 2.06, BANK 1 is EmuTOS.
 - **For the ST536 and STE536 only.** The TOS half does not run on a 68000. For that there is a separate ROM, see below.
