@@ -4,6 +4,33 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.19 - 1 January 2027
+
+Build 1.18 was not published, its changes are in here.
+
+Faster:
+
+- **Windows, dialog boxes and menus are drawn faster**, and programs that use GEM get answers from it sooner. It shows most with [EVDI](https://github.com/exxosuk/EVDI) loaded. GEMBench 7.19 with EVDI, in seconds:
+
+| | 1.17 | 1.19 | Less time |
+|---|---|---|---|
+| ST536 and STE536, GEM Dialog Box | 1.265 | 0.955 | 25% |
+| ST536 and STE536, GEM Window | 1.685 | 1.450 | 14% |
+| 8MHz STE with the 68000 ROM, GEM Dialog Box | 4.385 | 3.010 | 31% |
+| 8MHz STE with the 68000 ROM, GEM Window | 4.400 | 2.870 | 35% |
+
+My own STE536 took 0.955 and 1.440 seconds with 1.19.
+
+Changed:
+
+- In Install Icon, the pictures go past at the same pace on every machine when you hold an arrow down. With a fast CPU they ran past too quickly to stop at the one you wanted. The other lists in the desktop that move while you hold an arrow do the same now.
+
+Fixed, in the experimental ROM for the 68000 only:
+
+- Small text was drawn slower than by Atari's TOS on a machine with a blitter. GEMBench Small Text on an 8MHz STE took 34.0 seconds, now it is 23.1 (Atari's TOS 2.06: 22.6).
+
+1.17 is still here for now, in the same folders. 1.16 is not here any more.
+
 ## LOADTOS 1.2 - 31 December 2026
 
 New here: a program that starts one of these TOS images from a file, so you can try a build before you program a ROM. It is in the loadtos folder.
@@ -19,7 +46,7 @@ New:
 - **Desktop Configuration** shows the free ST-RAM and the free TT-RAM separately, in KB or MB, for example "Free: ST-RAM 3914 KB, TT-RAM 53.7 MB". Before it was one long number in bytes for both.
 - **Desktop Info** shows the build number and its date.
 
-Both are in all nine languages. 1.16 is still here for now, in the same folders.
+Both are in all nine languages.
 
 ## 1.16 - 31 December 2026
 

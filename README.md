@@ -6,21 +6,21 @@ By exxos - [exxosforum.co.uk](https://www.exxosforum.co.uk)
 
 ## Which file
 
-Current build: **1.17**, 31 December 2026. What changed in every build is in [CHANGELOG.md](CHANGELOG.md).
+Current build: **1.19**, 1 January 2027. What changed in every build is in [CHANGELOG.md](CHANGELOG.md).
 
 | File in roms | First half | Second half |
 |---|---|---|
-| ST536_TOS_1.17_UK.bin | TOS 2.06, UK | EmuTOS 1.4, UK |
-| ST536_TOS_1.17_US.bin | TOS 2.06, US | EmuTOS 1.4, US |
-| ST536_TOS_1.17_DE.bin | TOS 2.06, German | EmuTOS 1.4, German |
-| ST536_TOS_1.17_FR.bin | TOS 2.06, French | EmuTOS 1.4, French |
-| ST536_TOS_1.17_ES.bin | TOS 2.06, Spanish | EmuTOS 1.4, Spanish |
-| ST536_TOS_1.17_IT.bin | TOS 2.06, Italian | EmuTOS 1.4, Italian |
-| ST536_TOS_1.17_SE.bin | TOS 2.06, Swedish | EmuTOS 1.4, Swedish |
-| ST536_TOS_1.17_SG.bin | TOS 2.06, Swiss German | EmuTOS 1.4, Swiss German |
-| ST536_TOS_1.17_SF.bin | TOS 2.06, Swiss French | EmuTOS 1.4, French (there is no Swiss French EmuTOS, so its keyboard is the French one) |
+| ST536_TOS_1.19_UK.bin | TOS 2.06, UK | EmuTOS 1.4, UK |
+| ST536_TOS_1.19_US.bin | TOS 2.06, US | EmuTOS 1.4, US |
+| ST536_TOS_1.19_DE.bin | TOS 2.06, German | EmuTOS 1.4, German |
+| ST536_TOS_1.19_FR.bin | TOS 2.06, French | EmuTOS 1.4, French |
+| ST536_TOS_1.19_ES.bin | TOS 2.06, Spanish | EmuTOS 1.4, Spanish |
+| ST536_TOS_1.19_IT.bin | TOS 2.06, Italian | EmuTOS 1.4, Italian |
+| ST536_TOS_1.19_SE.bin | TOS 2.06, Swedish | EmuTOS 1.4, Swedish |
+| ST536_TOS_1.19_SG.bin | TOS 2.06, Swiss German | EmuTOS 1.4, Swiss German |
+| ST536_TOS_1.19_SF.bin | TOS 2.06, Swiss French | EmuTOS 1.4, French (there is no Swiss French EmuTOS, so its keyboard is the French one) |
 
-**Previous build: 1.16.** It is still here for now, in the same folders, with 1.16 in the file names. It has a fault: dropping a file on a program does not start it. Please use 1.17.
+**Previous build: 1.17.** It is still here for now, in the same folders, with 1.17 in the file names.
 
 ## Fitting it
 
@@ -49,9 +49,11 @@ The roms_68000_experimental folder has the same TOS made to run on a plain 68000
 
 | Files | For |
 |---|---|
-| ST536_TOS_1.17_68000_xx.bin | one 27C4096, with EmuTOS in the second half |
-| ST536_TOS_1.17_68000_xx_SWAPPED.bin | the same with the bytes swapped |
-| two_chips/ST536_TOS_1.17_68000_xx_HI.bin and _LO.bin | two 8 bit ROMs of 128K each, TOS only. HI has the even bytes (D8 to D15), LO the odd ones (D0 to D7) |
+| ST536_TOS_1.19_68000_xx.bin | one 27C4096, with EmuTOS in the second half |
+| ST536_TOS_1.19_68000_xx_SWAPPED.bin | the same with the bytes swapped |
+| two_chips/ST536_TOS_1.19_68000_xx_HI.bin and _LO.bin | two 8 bit ROMs of 128K each, TOS only. HI has the even bytes (D8 to D15), LO the odd ones (D0 to D7) |
+
+If you already have a 68000 ROM of build 1.17 or older, please take 1.19. The old ones draw small text slower than they should on a machine with a blitter.
 
 If you have an ST536 or STE536, use the normal ROM instead.
 
@@ -59,7 +61,7 @@ If you have an ST536 or STE536, use the normal ROM instead.
 
 **Use at your own risk.** It works for me, but it may not work for everyone. There is no warranty of any kind.
 
-Builds 1.10, 1.16 and 1.17 of the UK TOS have run on my own STE536, 1.16 and 1.17 only for a quick test so far (31 December 2026). The other builds, the other languages and the EmuTOS half have only been tested in an emulator. If you try one of them, please let me know how it goes on [exxosforum.co.uk](https://www.exxosforum.co.uk).
+Builds 1.10, 1.16, 1.17 and 1.19 of the UK TOS have run on my own STE536, the last three only for a quick test so far (1 January 2027). The other builds, the other languages and the EmuTOS half have only been tested in an emulator. If you try one of them, please let me know how it goes on [exxosforum.co.uk](https://www.exxosforum.co.uk).
 
 **Licence.** My own work in it is for private, non-commercial use only: free to share unchanged with the credit kept, nothing to be sold, no reverse engineering. The full terms are in [LICENSE.TXT](LICENSE.TXT).
 
