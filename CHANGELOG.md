@@ -4,6 +4,27 @@ Everything that changed in the ST536 TOS since the first version, newest build f
 
 Times were measured in an emulator set up with the speeds of my own STE536 board, unless it says otherwise. Your machine will differ a bit.
 
+## 1.23 - 2 January 2027
+
+Build 1.22 was not published, its changes are in here. This one is about floppy drives which can do 1.44MB as well as 720K. It has only been tested in an emulator so far. If you only use 720K disks, it is the same as 1.21 until a disk gives an error.
+
+Fixed, on a machine where this TOS does the switching between 720K and 1.44MB:
+
+- A good 720K disk could come up as "may be damaged" after a single bad read, and it stayed like that until the drive had stopped.
+- A 720K disk changed for a 1.44MB one, or the other way round, was not recognised while the drive was still turning.
+- With a 720K disk in one drive and a 1.44MB disk in the other, going from one to the other could take over 2 seconds.
+
+On every machine: after an error, the drive now finds the track again and checks it before the next try.
+
+Fixed, on a Mega STE with the experimental ROM for the 68000:
+
+- 1.44MB disks work in the Mega STE's own high density drive. Before this, only 720K disks could be read there.
+- Using a floppy switched the Serial 2 socket over to the LAN socket. It doesn't do that any more.
+
+Formatting a 1.44MB disk is the one thing I could not test, as the emulator can't do it.
+
+1.21 is not here any more, as 1.23 takes its place. 1.19 and 1.17 are still here for now, in the same folders.
+
 ## 1.21 - 1 January 2027
 
 Build 1.20 was not published, its changes are in here. This one is about floppies. It has only been tested in an emulator so far, with the times of a real drive.
@@ -24,8 +45,6 @@ Fixed:
 
 - When Format found a bad sector, it marked the wrong part of the disk as bad. So the bad part was still used for files. Atari's TOS 2.06 does it as well. Now it marks the part where the bad sector really is.
 - After the drive moves its head, Format and the whole disk copy always give it time to settle before anything is written. Before this, it depended on how long the computer took.
-
-1.19 and 1.17 are still here for now, in the same folders.
 
 ## 1.19 - 1 January 2027
 

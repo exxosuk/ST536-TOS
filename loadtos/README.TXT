@@ -7,7 +7,7 @@ What it does
 
 How to use it
   1. Take the TOS for your country from the roms folder, for example
-     ST536_TOS_1.21_UK.bin. Not one from roms_byteswapped, and not one
+     ST536_TOS_1.23_UK.bin. Not one from roms_byteswapped, and not one
      for the 68000.
   2. Rename it to TOS.IMG and put it in one folder with LOADTOS.TTP, on
      the hard disk or on a floppy.

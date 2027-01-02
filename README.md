@@ -6,21 +6,21 @@ By exxos - [exxosforum.co.uk](https://www.exxosforum.co.uk)
 
 ## Which file
 
-Current build: **1.21**, 1 January 2027. What changed in every build is in [CHANGELOG.md](CHANGELOG.md).
+Current build: **1.23**, 2 January 2027. What changed in every build is in [CHANGELOG.md](CHANGELOG.md).
 
-**1.21 has only been tested in an emulator so far.** If you would rather have one which has already run on my own STE536, take 1.19. It is in the same folders, with 1.19 in the file names.
+**1.23 has only been tested in an emulator so far.** If you would rather have one which has already run on my own STE536, take 1.19. It is in the same folders, with 1.19 in the file names.
 
 | File in roms | First half | Second half |
 |---|---|---|
-| ST536_TOS_1.21_UK.bin | TOS 2.06, UK | EmuTOS 1.4, UK |
-| ST536_TOS_1.21_US.bin | TOS 2.06, US | EmuTOS 1.4, US |
-| ST536_TOS_1.21_DE.bin | TOS 2.06, German | EmuTOS 1.4, German |
-| ST536_TOS_1.21_FR.bin | TOS 2.06, French | EmuTOS 1.4, French |
-| ST536_TOS_1.21_ES.bin | TOS 2.06, Spanish | EmuTOS 1.4, Spanish |
-| ST536_TOS_1.21_IT.bin | TOS 2.06, Italian | EmuTOS 1.4, Italian |
-| ST536_TOS_1.21_SE.bin | TOS 2.06, Swedish | EmuTOS 1.4, Swedish |
-| ST536_TOS_1.21_SG.bin | TOS 2.06, Swiss German | EmuTOS 1.4, Swiss German |
-| ST536_TOS_1.21_SF.bin | TOS 2.06, Swiss French | EmuTOS 1.4, French (there is no Swiss French EmuTOS, so its keyboard is the French one) |
+| ST536_TOS_1.23_UK.bin | TOS 2.06, UK | EmuTOS 1.4, UK |
+| ST536_TOS_1.23_US.bin | TOS 2.06, US | EmuTOS 1.4, US |
+| ST536_TOS_1.23_DE.bin | TOS 2.06, German | EmuTOS 1.4, German |
+| ST536_TOS_1.23_FR.bin | TOS 2.06, French | EmuTOS 1.4, French |
+| ST536_TOS_1.23_ES.bin | TOS 2.06, Spanish | EmuTOS 1.4, Spanish |
+| ST536_TOS_1.23_IT.bin | TOS 2.06, Italian | EmuTOS 1.4, Italian |
+| ST536_TOS_1.23_SE.bin | TOS 2.06, Swedish | EmuTOS 1.4, Swedish |
+| ST536_TOS_1.23_SG.bin | TOS 2.06, Swiss German | EmuTOS 1.4, Swiss German |
+| ST536_TOS_1.23_SF.bin | TOS 2.06, Swiss French | EmuTOS 1.4, French (there is no Swiss French EmuTOS, so its keyboard is the French one) |
 
 **Previous builds: 1.19 and 1.17.** They are still here for now, in the same folders.
 
@@ -52,11 +52,11 @@ The roms_68000_experimental folder has the same TOS made to run on a plain 68000
 
 | Files | For |
 |---|---|
-| ST536_TOS_1.21_68000_xx.bin | one 27C4096, with EmuTOS in the second half |
-| ST536_TOS_1.21_68000_xx_SWAPPED.bin | the same with the bytes swapped |
-| two_chips/ST536_TOS_1.21_68000_xx_HI.bin and _LO.bin | two 8 bit ROMs of 128K each, TOS only. HI has the even bytes (D8 to D15), LO the odd ones (D0 to D7) |
+| ST536_TOS_1.23_68000_xx.bin | one 27C4096, with EmuTOS in the second half |
+| ST536_TOS_1.23_68000_xx_SWAPPED.bin | the same with the bytes swapped |
+| two_chips/ST536_TOS_1.23_68000_xx_HI.bin and _LO.bin | two 8 bit ROMs of 128K each, TOS only. HI has the even bytes (D8 to D15), LO the odd ones (D0 to D7) |
 
-If you already have a 68000 ROM of build 1.17 or older, please take a newer one. The old ones draw small text slower than they should on a machine with a blitter.
+If you already have a 68000 ROM of build 1.17 or older, please take a newer one. The old ones draw small text slower than they should on a machine with a blitter. On a Mega STE, please take 1.23: the older ones can't use its high density drive, and they switch its Serial 2 socket over to LAN.
 
 If you have an ST536 or STE536, use the normal ROM instead.
 
@@ -64,7 +64,7 @@ If you have an ST536 or STE536, use the normal ROM instead.
 
 **Use at your own risk.** It works for me, but it may not work for everyone. There is no warranty of any kind.
 
-Builds 1.10, 1.16, 1.17 and 1.19 of the UK TOS have run on my own STE536, the last three only for a quick test so far (1 January 2027). Build 1.21, the other builds, the other languages and the EmuTOS half have only been tested in an emulator. If you try one of them, please let me know how it goes on [exxosforum.co.uk](https://www.exxosforum.co.uk).
+Builds 1.10, 1.16, 1.17 and 1.19 of the UK TOS have run on my own STE536, the last three only for a quick test so far (1 January 2027). Build 1.23, the other builds, the other languages and the EmuTOS half have only been tested in an emulator. If you try one of them, please let me know how it goes on [exxosforum.co.uk](https://www.exxosforum.co.uk).
 
 **Licence.** My own work in it is for private, non-commercial use only: free to share unchanged with the credit kept, nothing to be sold, no reverse engineering. The full terms are in [LICENSE.TXT](LICENSE.TXT).
 
